@@ -73,7 +73,8 @@ By a simple averaging argument, the moduli in $[m_1, m_2]$ have a choice of resi
 an $\varepsilon(m_1, m_2)$-almost covering system, where
 $\varepsilon(m_1, m_2) = \prod_{m_1 \leq m \leq m_2} (1 - 1/m)$.
 -/
-@[category textbook, AMS 11]
+@[category textbook, AMS 11, formal_proof using lean4 at
+  "https://github.com/MelQiao/lean-proofs/blob/1d955c09e610b219192cbede490de21e9bb5731e/Erdos27Averaging/Solution.lean#L165"]
 theorem erdos_27.variants.averaging (m₁ m₂ : ℕ) (hm₁ : 1 ≤ m₁) :
     ∃ a : ℕ → ℕ, IsAlmostCovering (∏ m ∈ Finset.Icc m₁ m₂, (1 - 1 / (m : ℝ)))
       (Finset.Icc m₁ m₂) a := by
